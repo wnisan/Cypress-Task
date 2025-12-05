@@ -41,3 +41,4 @@ npm run test:all
 Запуск конкретного теста с видео:
 npm run test:video
 
+
