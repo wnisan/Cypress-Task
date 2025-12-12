@@ -1,0 +1,18 @@
+{
+  "name": "cypress-ecommerce-test",
+  "version": "1.0.0",
+  "description": "Cypress test for e-commerce website",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run --spec \"cypress/e2e/women-section.cy.ts\"",
+    "test:all": "cypress run",
+    "test:video": "cypress run --browser chrome --spec \"cypress/e2e/women-section.cy.ts\""
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": ["cypress", "e2e", "testing"],
+  "author": "Your Name"
+}
