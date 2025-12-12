@@ -31,23 +31,5 @@ export class CartPage {
       })
   }
 
-// Получает информацию о продуктах в корзине
-  getCartProducts(): Cypress.Chainable<Array<{ name: string; price: string }>> {
-    return cy.get(this.cartRows).then(($rows) => {
-      const products: Array<{ name: string; price: string }> = []
-      
-      $rows.each((index, row) => {
-        const $row = Cypress.$(row)
-        const name = $row.find(this.productNameCell).text().trim()
-        const price = $row.find('td.cart_price p').text().trim()
-        
-        if (name) {
-          products.push({ name, price })
-        }
-      })
-      
-      return products
-    })
-  }
 }
 

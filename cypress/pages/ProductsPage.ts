@@ -10,16 +10,9 @@ export class ProductsPage {
   filterByBrand(brandName: string): void {
     cy.get('body', { timeout: 10000 }).then(($body) => {
       // Проверяем наличие секции брендов
-      if ($body.find('.brands-name, .brands_products').length > 0) {
         cy.contains('a', new RegExp(brandName, 'i'), { timeout: 10000 })
           .should('be.visible', { message: `Бренд "${brandName}" должен быть найден на странице` })
           .click({ force: true })
-      } else {
-        // Альтернативный способ 
-        cy.contains('a', new RegExp(brandName, 'i'), { timeout: 10000 })
-          .should('be.visible', { message: `Бренд "${brandName}" должен быть найден на странице` })
-          .click({ force: true })
-      }
     })
 
     // Ждем обновления списка продуктов после фильтрации

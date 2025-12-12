@@ -1,14 +1,10 @@
 /// <reference types="cypress" />
 
 export class HomePage {
-  // Селекторы
-  private readonly productsLink = 'a[href="/products"]'
-  private readonly logo = 'img[src="/static/images/home/logo.png"]'
 
 // Открывает главную страницу
   visit(): void {
-    cy.visit('https://automationexercise.com/', { timeout: 60000 })
-    cy.wait(2000) 
+    cy.visit('https://automationexercise.com/', { timeout: 60000 }) 
     this.verifyPageLoaded()
   }
 
